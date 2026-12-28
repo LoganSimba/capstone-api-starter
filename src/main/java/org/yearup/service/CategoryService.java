@@ -32,7 +32,8 @@ public class CategoryService
     public Category create(Category category)
     {
         // create a new category
-        return null;
+        category.setCategoryId(0);
+        return categoryRepository.save(category);//spring will turn the json body into a category when POST comes in
     }
 
     public Category update(int categoryId, Category category)
