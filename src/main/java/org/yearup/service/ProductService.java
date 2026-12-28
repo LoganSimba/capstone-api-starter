@@ -27,8 +27,7 @@ public class ProductService
                        .filter(p -> minPrice == null || p.getPrice().compareTo(minPrice) >= 0)
                        .filter(p -> maxPrice == null || p.getPrice().compareTo(maxPrice) <= 0)
                        .filter(p -> subCategory == null || subCategory.equalsIgnoreCase(p.getSubCategory()))
-                       .filter(Product::isFeatured)
-                       .toList();
+                       .toList();//fix bug(removeed filter for isfeatured games to show all games, featured and not featured)
     }
 
     public List<Product> listByCategoryId(int categoryId)
