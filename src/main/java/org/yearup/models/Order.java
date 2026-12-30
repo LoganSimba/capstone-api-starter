@@ -1,4 +1,4 @@
-package org.yearup.controllers;
+package org.yearup.models;
 
 import jakarta.persistence.*;
 
